@@ -1,0 +1,9 @@
+name: skyblock
+version: '${version}'
+
+main: de.murmelmeister.skyblock.Skyblock
+bootstrapper: de.murmelmeister.skyblock.SkyblockBootstrap
+api-version: '26.2'
+load: POSTWORLD
+
+authors: [ Murmelmeister ]
