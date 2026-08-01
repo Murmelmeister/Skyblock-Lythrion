@@ -112,6 +112,7 @@ public class IslandTemplate {
     }
 
     public static Location getSpawnPoint(World world) {
+        if (Files.notExists(TEMPLATE_PATH)) return null;
         try (BufferedReader reader = Files.newBufferedReader(TEMPLATE_PATH, StandardCharsets.UTF_8)) {
             String line;
             int lineNumber = 0;
@@ -141,6 +142,7 @@ public class IslandTemplate {
     }
 
     public static void read(World world) {
+        if (Files.notExists(TEMPLATE_PATH)) return;
         try (BufferedReader reader = Files.newBufferedReader(TEMPLATE_PATH, StandardCharsets.UTF_8)) {
             String line;
             int lineNumber = 0;
